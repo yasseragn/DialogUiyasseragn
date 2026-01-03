@@ -12,7 +12,7 @@
   },
   "second_dialog": {
     "is_active": true,
-    "version": 1,
+    "version": 2,
     "can_close": true,
     "title": "تابعنا على يوتيوب",
     "message": "شروحات حصرية وكواليس التطوير تجدها في قناتنا.",
