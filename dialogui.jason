@@ -11,8 +11,8 @@
     "telegram_link": "https://t.me/yasseragnoff"
   },
   "second_dialog": {
-    "is_active": false,
-    "version": 2,
+    "is_active": true,
+    "version": 3,
     "can_close": true,
     "title": "تابعنا على يوتيوب",
     "message": "شروحات حصرية وكواليس التطوير تجدها في قناتنا.",
