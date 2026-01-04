@@ -11,7 +11,7 @@
     "telegram_link": "https://t.me/yasseragnoff"
   },
   "second_dialog": {
-    "is_active": true,
+    "is_active": false,
     "version": 2,
     "can_close": true,
     "title": "تابعنا على يوتيوب",
